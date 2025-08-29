@@ -105,7 +105,7 @@ end;
 
 procedure TScrollLockThread.Execute;
 const
-  INTERVALO_MS = 2 * 60 * 1; // 2 minutos em ms
+  INTERVALO_MS = 2 * 60 * 1000; // 2 minutos em ms
 var
   Elapsed: Integer;
   Step: Integer;
